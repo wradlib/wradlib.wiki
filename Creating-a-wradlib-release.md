@@ -4,7 +4,7 @@
 * Update [wradlib/doc/source/release_notes.rst](https://github.com/wradlib/wradlib/blob/master/doc/source/release_notes.rst)  
     This should be done within a dedicated pull request
 
-* Set `ISRELEASED` in [wradlib/setup.py](https://github.com/wradlib/wradlib/blob/master/setup.py#L56) to `TRUE`, check correct version number  
+* Set `ISRELEASED` in [wradlib/setup.py](https://github.com/wradlib/wradlib/blob/master/setup.py#L56) to `True`, check correct version number  
     This can be done directly at the master branch
 
 * Draft a new release by going to `<code>`, then `releases` and then clicking the green button [Draft a new release](https://github.com/wradlib/wradlib/releases/new)
@@ -16,7 +16,7 @@
 
 * Publish release if everything is fine
 
-* Set `ISRELEASED` in [wradlib/setup.py](https://github.com/wradlib/wradlib/blob/master/setup.py#L56) to `FALSE`, increase version number
+* Set `ISRELEASED` in [wradlib/setup.py](https://github.com/wradlib/wradlib/blob/master/setup.py#L56) to `False`, increase version number
     This can be done directly at the master branch
 
 If these steps are carried out in this order, a new release/tag will be created. On Travis-CI the release is installed and tested once more. The docs are created and uploaded to http://wradlib.org/wradlib-docs. A source tarball of the release is deployed with [PyPI - the Python Package Index](https://pypi.python.org/pypi/wradlib) as well.
