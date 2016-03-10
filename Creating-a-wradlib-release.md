@@ -16,7 +16,7 @@
 
 * Publish release if everything is fine
 
+If these steps are carried out in this order, a new release/tag will be created. On Travis-CI the release is installed and tested once more. The docs are created and uploaded to http://wradlib.org/wradlib-docs. A source tarball of the release is deployed with [PyPI - the Python Package Index](https://pypi.python.org/pypi/wradlib) as well.
+
 * Set `ISRELEASED` in [wradlib/setup.py](https://github.com/wradlib/wradlib/blob/master/setup.py#L56) to `False`, increase version number
     This can be done directly at the master branch
-
-If these steps are carried out in this order, a new release/tag will be created. On Travis-CI the release is installed and tested once more. The docs are created and uploaded to http://wradlib.org/wradlib-docs. A source tarball of the release is deployed with [PyPI - the Python Package Index](https://pypi.python.org/pypi/wradlib) as well.
