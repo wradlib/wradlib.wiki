@@ -1,11 +1,6 @@
-Home
 * [[General Overview | Home]]
-
-Installation
 * [[Installation | gen. Installation]]
-    * [[Dependencies | gen. Dependencies]]
-
-Developing
+    + [[Dependencies | gen. Dependencies]]
 * [[Developing | dev. Information]]
-    * [[Releasing | dev. creating a wradlib release]]
+    + [[Releasing | dev. creating a wradlib release]]
 
