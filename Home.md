@@ -1,6 +1,11 @@
 Welcome to the wradlib wiki!
 
-Information for Developers:
+This wiki is organised as follows to give you a quick overwiew:
 
-*  [[Creating a wradlib release| dev. creating a wradlib release]]
-*  tbc
+## General Overview 
+[[Home | Home]]
+## Information about Installation 
+[[Installation | gen. Installation]]
+## Information for Developers 
+[[Developing | dev. Information]]
+* [[Releasing | dev. creating a wradlib release]]
