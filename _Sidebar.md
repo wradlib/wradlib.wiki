@@ -1,4 +1,4 @@
-* [[General Overview | Home]]
+* [[General Overview]]
 * [[Installation | gen. Installation]]
     + [[Dependencies | gen. Dependencies]]
 * [[Developing | dev. Information]]
