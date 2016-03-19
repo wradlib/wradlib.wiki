@@ -1,1 +1,1 @@
-[[wradlib.org | http://wradlib.org]] -- [[Documentation | http://wradlib.org/wradlib-docs]] --  [[Forum | https://groups.google.com/forum/#!forum/wradlib-users]]
+![wradlib-logo.png](https://avatars0.githubusercontent.com/u/17337229?v=3&s=20) [[wradlib.org | http://wradlib.org]] -- ![wradlib-logo.png](https://avatars0.githubusercontent.com/u/17337229?v=3&s=20)[[Documentation | http://wradlib.org/wradlib-docs]] --  ![wradlib-logo.png](https://avatars0.githubusercontent.com/u/17337229?v=3&s=20)[[Forum | https://groups.google.com/forum/#!forum/wradlib-users]]
