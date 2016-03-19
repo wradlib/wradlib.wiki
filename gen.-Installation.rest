@@ -1,7 +1,7 @@
 Installation
 ------------
 
-In order to run *wradlib*, you need to have a Python interpreter installed on your local computer, as well as a number of Python packages (`Dependencies`_). We recommend to install `Anaconda <https://www.continuum.io/why-anaconda/>`_ as it installs Python, a number of required packages, and other useful tools (e.g. spyder).
+In order to run *wradlib*, you need to have a Python interpreter installed on your local computer, as well as a number of Python packages (`Dependencies <https://github.com/wradlib/wradlib/wiki/gen.-Dependencies#dependencies>`_). We recommend to install `Anaconda <https://www.continuum.io/why-anaconda/>`_ as it installs Python, a number of required packages, and other useful tools (e.g. spyder).
 
 Using Anaconda the installation process is harmonised across platforms. Download and install the latest Anaconda distribution from https://www.continuum.io/downloads for your specific OS.
 The latest distribution tested by us are **Anaconda2-2.5.0** and **Anaconda3-2.5.0** (for python2.7 and python3 respectively).
