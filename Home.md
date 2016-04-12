@@ -3,8 +3,11 @@ Welcome to the wradlib wiki!
 
 This wiki is organised as follows to give you a quick overwiew:
 
-* General Overview 
-* Information about Installation 
-* Information for Developers 
+* [[General Overview | Home]]
+  + [[Installation | gen. Installation]]
+    - [[Dependencies | gen. Dependencies]]
+  + [[Developing | dev. Information]]
+    - [[Releasing | dev. creating a wradlib release]]
+    - [[Notebook Workflow | dev. notebook workflow]]
 
-Using the right sidebar navigation to find your way.
+Use also the right sidebar navigation to find your way.
