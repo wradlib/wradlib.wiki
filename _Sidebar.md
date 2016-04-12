@@ -3,4 +3,5 @@
     + [[Dependencies | gen. Dependencies]]
 * [[Developing | dev. Information]]
     + [[Releasing | dev. creating a wradlib release]]
+    + [[Notebook Workflow | dev. notebook workflow]]
 
