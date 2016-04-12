@@ -1,6 +1,6 @@
 # Information for wradlib developers
 
 Information for Developers:
-
-*  [[Creating a wradlib release| dev. creating a wradlib release]]
-*  tbc
+* [[Create a Release | dev. creating a wradlib release]]
+* [[Notebook Workflow | dev. notebook workflow]]
+* tbc
