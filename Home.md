@@ -9,5 +9,6 @@ This wiki is organised as follows to give you a quick overwiew:
   + [[Developing | dev. Information]]
     - [[Releasing | dev. creating a wradlib release]]
     - [[Notebook Workflow | dev. notebook workflow]]
+    - [[Wradlib Data | dev. wradlib data]]
 
 Use also the right sidebar navigation to find your way.
