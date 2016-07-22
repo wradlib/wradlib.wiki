@@ -3,7 +3,7 @@ Welcome to the wradlib wiki!
 
 This wiki is organised as follows to give you a quick overwiew:
 
-* [[General Overview | Home]]
+* [[General Overview | General Overview]]
   + [[Installation | gen. Installation]]
     - [[Dependencies | gen. Dependencies]]
   + [[Developing | dev. Information]]
