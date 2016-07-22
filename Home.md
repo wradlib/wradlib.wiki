@@ -8,6 +8,7 @@ This wiki is organised as follows to give you a quick overwiew:
     - [[Dependencies | gen. Dependencies]]
   + [[Developing | dev. Information]]
     - [[Releasing | dev. creating a wradlib release]]
+    - [[Devel Releases | dev. rolling test releases]]
     - [[Notebook Workflow | dev. notebook workflow]]
     - [[Wradlib Data | dev. wradlib data]]
 
