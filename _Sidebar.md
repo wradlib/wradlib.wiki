@@ -6,4 +6,5 @@
     + [[Devel Releases | dev. devel releases]]
     + [[Notebook Workflow | dev. notebook workflow]]
     + [[Wradlib Data | dev. wradlib data]]
+    + [[git tips and tricks | dev. git trips and tricks]]
 
