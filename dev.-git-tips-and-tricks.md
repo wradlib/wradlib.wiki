@@ -2,6 +2,7 @@
 
 ## I messed up my fork and want to make it look exactly like wradlib:master again
 
+This procedure is not only useful in case of a messy fork. This way, you can also get your own fork in sync with the upstream master after [squash merging](https://github.com/blog/2141-squash-your-commits) a pull request. 
 The solution was found  [here](http://stackoverflow.com/questions/9646167/clean-up-a-fork-and-restart-it-from-the-upstream).
 
 ```shell
