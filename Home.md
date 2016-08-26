@@ -11,5 +11,6 @@ This wiki is organised as follows to give you a quick overwiew:
     - [[Devel Releases | dev. devel releases]]
     - [[Notebook Workflow | dev. notebook workflow]]
     - [[Wradlib Data | dev. wradlib data]]
+    - [[git tips and tricks | dev. git tips and tricks]]
 
 Use also the right sidebar navigation to find your way.
