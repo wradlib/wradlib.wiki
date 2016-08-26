@@ -1,4 +1,4 @@
-# Here we collect snippets of useful git commands
+# Collect of useful git snippets
 
 ## I messed up my fork and want to make it look exactly like wradlib:master again
 
