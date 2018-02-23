@@ -2,6 +2,7 @@
 * [[Installation | gen. Installation]]
     + [[Dependencies | gen. Dependencies]]
 * [[Developing | dev. Information]]
+    + [[Docstring Syntax | dev. Docstring-Syntax - Sample-Function]]
     + [[Releasing | dev. creating a wradlib release]]
     + [[Devel Releases | dev. devel releases]]
     + [[Notebook Workflow | dev. notebook workflow]]
