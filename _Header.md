@@ -1,1 +1,1 @@
-[[wradlib.org | http://wradlib.org]] -- [[Documentation | http://wradlib.org/wradlib-docs]] --  [[Forum | https://groups.google.com/forum/#!forum/wradlib-users]]
+[[wradlib.org | http://wradlib.org]] -- [[Documentation | http://docs.wradlib.org]] --  [[Forum | https://groups.google.com/forum/#!forum/wradlib-users]]
