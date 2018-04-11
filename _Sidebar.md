@@ -2,6 +2,7 @@
 * [[Installation | gen. Installation]]
     + [[Dependencies | gen. Dependencies]]
 * [[Developing | dev. Information]]
+    + [[Branching Model | dev. branching model]]
     + [[Docstring Syntax | dev. Docstring-Syntax - Sample-Function]]
     + [[Releasing | dev. creating a wradlib release]]
     + [[Devel Releases | dev. devel releases]]
