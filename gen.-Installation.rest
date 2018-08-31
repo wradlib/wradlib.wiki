@@ -1,4 +1,0 @@
-Installation
-------------
-
-For Installation pleaser refer to the [Installation-Section](http://docs.wradlib.org/en/latest/gettingstarted.html#installation) of the wradlib-docs.
