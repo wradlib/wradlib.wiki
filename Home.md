@@ -9,6 +9,7 @@ This wiki is organised as follows to give you a quick overwiew:
   + [[Developing | dev. Information]]
     - [[Branching Model | dev. branching model]]
     - [[Docstring Syntax | dev. Docstring-Syntax - Sample-Function]]
+    - [[ReadTheDocs | dev. ReadTheDocs]]
     - [[Releasing | dev. creating a wradlib release]]
     - [[Devel Releases | dev. devel releases]]
     - [[Notebook Workflow | dev. notebook workflow]]
