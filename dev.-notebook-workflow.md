@@ -7,6 +7,6 @@
 
 * The rendering takes place while running the notebooks as unittest with ``testrunner`` using ``nbconvert`` API. Code coverage can be measured in the same process.
 
-* For incorporation into docs the rendered notebooks will be pulled in by [wradlib-docs](https://github.com/wradlib/wradlib-docs) into the `sources` directory by Travis-CI. Developers should add the notebook in the `toc` of the respective rst-file. Sphinx-extension ``nbsphinx`` transforms the rendered notebook to the doc-html output.
+* For incorporation into docs the rendered notebooks will be pulled in by [wradlib-docs](https://github.com/wradlib/wradlib-docs) into the `sources` directory by Travis-CI. Developers should add a link to the notebook in the main [overview.ipynb](https://github.com/wradlib/wradlib-notebooks/blob/master/notebooks/overview.ipynb) or any other appropriate notebook. Sphinx-extension ``nbsphinx`` transforms the rendered notebook to the doc-html output.
 
 
