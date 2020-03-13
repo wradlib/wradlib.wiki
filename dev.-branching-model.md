@@ -3,7 +3,7 @@
 There are several git branching models out there:
 
 * [A stable mainline branching model for Git](http://www.bitsnbites.eu/a-stable-mainline-branching-model-for-git/) [1]
-* [A succesful Git branching model considered harmful](https://barro.github.io/2016/02/a-succesful-git-branching-model-considered-harmful/) [2]
+* [A successful Git branching model considered harmful](https://barro.github.io/2016/02/a-succesful-git-branching-model-considered-harmful/) [2]
 * [An Automated Git Branching Flow](http://www.josra.org/blog/An-automated-git-branching-strategy.html) [3]
 
 wradlib will stick more or less to the branching models proposed in the above links. Means that we try to stick to these commitments (derived from the above):
