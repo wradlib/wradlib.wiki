@@ -7,6 +7,7 @@
     + [[ReadTheDocs | dev. ReadTheDocs]]
     + [[Releasing | dev. creating a wradlib release]]
     + [[Devel Releases | dev. devel releases]]
+    + [[Docker Images | dev. Docker]]
     + [[Notebook Workflow | dev. notebook workflow]]
     + [[Wradlib Data | dev. wradlib data]]
     + [[git tips and tricks | dev. git tips and tricks]]
