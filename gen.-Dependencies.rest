@@ -3,7 +3,6 @@ Dependencies
 
 *wradlib* was not designed to be a self-contained library. Besides extensive use of Numpy and Scipy, *wradlib* uses additional libraries, which you will need to install before you can use *wradlib*.
 
-.. tabularcolumns:: |L|L|L|]
 
 +------------+-----------+-------------+
 | Package    |    min    | recommended |
@@ -12,7 +11,7 @@ Dependencies
 +------------+-----------+-------------+
 | matplotlib | >= 1.5.0  | >= 2.1.0    |
 +------------+-----------+-------------+
-| scipy      | >= 0.9    | >= 1.0.0   |
+| scipy      | >= 0.9    | >= 1.0.0    |
 +------------+-----------+-------------+
 | h5py       | >= 2.0.1  | >= 2.7.0    |
 +------------+-----------+-------------+
