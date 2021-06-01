@@ -18,7 +18,7 @@
 
 1. In [wradlib/wradlib-notebooks](https://github.com/wradlib/wradlib-notebooks):
 
-    1. Restart the latest Travis-Ci run, to render the notebooks with the just created X.Y.Z wradlib release. The notebooks will be rendered in a dedicated named branch (X.Y.Z)
+    1. Start a new reneder workflow from GitHub Actions, to render the notebooks with the just created X.Y.Z wradlib release. The notebooks will be rendered in a dedicated named branch (X.Y.Z)
 
     1. Create a release analog to the created release in `wradlib/wradlib` from the named branch (X.Y.Z) and tag it with `vX.Y.Z` to not interfere with the named branch.
 
