@@ -8,19 +8,19 @@ There are several git branching models out there:
 
 wradlib will stick more or less to the branching models proposed in the above links. Means that we try to stick to these commitments (derived from the above):
 
-- ## There is only one eternal, canonical branch: **master**.
+- ## There is only one eternal, canonical branch: **main**.
 - ## All development takes place in feature branches
-  + A feature branch is created locally, based on latest **master**
+  + A feature branch is created locally, based on latest **main**
   + A feature branch is CI tested via github Pull Request
-  + A feature branch is reviewed before integration in **master**
-  + Avoid merge commits (non-fast-forward) to **master**, use *rebase* (fast-forward) or *squash* instead providing a meaningful Pull Request title (eg. link to issue)
+  + A feature branch is reviewed before integration in **main**
+  + Avoid merge commits (non-fast-forward) to **main**, use *rebase* (fast-forward) or *squash* instead providing a meaningful Pull Request title (eg. link to issue)
 - ## Avoid long lived feature branches
   + Rebase often
   + Split large tasks into small workpackages
   + Utilize branch-by-abstraction for bigger tasks
-- ## Releases are branched out from **master** in a `release/MAJOR.MINOR` fashion
-  + Release branches are never merged back into **master**
-  + Bugfixes are implemented on **master** and cherry-picked to the release branch
+- ## Releases are branched out from **main** in a `release/MAJOR.MINOR` fashion
+  + Release branches are never merged back into **main**
+  + Bugfixes are implemented on **main** and cherry-picked to the release branch
   + Hotfixes can be implemented on the release branch
   + Patch releases are created from the release branch
 
