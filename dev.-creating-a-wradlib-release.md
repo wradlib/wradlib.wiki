@@ -5,6 +5,8 @@
 
     1. Confirm that MAJOR, MINOR and PATCH in setup.py are at the correct values
 
+    1. Check that all needed/new files are mentioned in MANIFEST.in
+
     1. Draft a new release by going to `<code>`, then `releases` and then clicking the green button [Draft a new release](https://github.com/wradlib/wradlib/releases/new)
 
     1. Set the tag version to X.Y.Z (where X, Y and Z are MAJOR, MINOR and PATCH version) according to the settings in setup.py
