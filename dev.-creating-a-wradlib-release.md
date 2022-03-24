@@ -1,22 +1,22 @@
 # Releasing
 ### To draft a new release the following steps are mandatory:
 
-1. In [wradlib/wradlib](https://github.com/wradlib/wradlib/):
+Since commit [dce9693](https://github.com/wradlib/wradlib/commit/dce9693c7a3df86d27eedb900e5b709f495de459) wradlib uses `setuptools_scm` to get the version from the git archive tag.
 
-    1. Confirm that MAJOR, MINOR and PATCH in setup.py are at the correct values
+1. In [wradlib/wradlib](https://github.com/wradlib/wradlib/):
 
     1. Check that all needed/new files are mentioned in MANIFEST.in
 
     1. Draft a new release by going to `<code>`, then `releases` and then clicking the green button [Draft a new release](https://github.com/wradlib/wradlib/releases/new)
 
-    1. Set the tag version to X.Y.Z (where X, Y and Z are MAJOR, MINOR and PATCH version) according to the settings in setup.py
+    1. Set the tag version to X.Y.Z (where X, Y and Z are MAJOR, MINOR and PATCH version)
 
     1. Add a release title, eg. `wradlib vX.Y.Z` or `Test release` and add a description  
        If this is a pre-release, check the box below
 
     1. Publish release if everything is fine
 
-    If these steps are carried out in this order, a new release/tag will be created. On CI the release is installed and tested once more. A source tarball of the release is deployed with [PyPI - the Python Package Index](https://pypi.python.org/pypi/wradlib) as well.
+    If these steps are carried out in this order, a new release/tag will be created. On CI the release is installed and tested once more. A source tarball and universal wheel of the release is deployed with [PyPI - the Python Package Index](https://pypi.python.org/pypi/wradlib) as well.
 
 1. In [wradlib/wradlib-notebooks](https://github.com/wradlib/wradlib-notebooks):
 
@@ -37,6 +37,5 @@
     1. Create a release analog to the created release in `wradlib/wradlib` from the latest commit and tag it with X.Y.Z.
 
     This creates new docker images labeled with X.Y.Z-min and X.Y.Z-full and uploads them to docker hub.
-
 
 The whole process can be further automated using CI, but the changes to the [wradlib-docs/source/release_notes.rst](https://github.com/wradlib/wradlib-docs/blob/master/source/release_notes.rst) need to be added by hand. 
