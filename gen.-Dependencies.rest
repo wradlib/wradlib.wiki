@@ -1,67 +1,9 @@
 Dependencies
 ------------
 
-*wradlib* was not designed to be a self-contained library. Besides extensive use of Numpy and Scipy, *wradlib* uses additional libraries, which you will need to install before you can use *wradlib*.
-
-
-+------------+-----------+-------------+
-| Package    |    min    | recommended |
-+============+===========+=============+
-| numpy      | >= 1.16   | >= 1.20     |
-+------------+-----------+-------------+
-| matplotlib | >= 3.0    | >= 3.3      |
-+------------+-----------+-------------+
-| scipy      | >= 1.4    | >= 1.6      |
-+------------+-----------+-------------+
-| h5py       | >= 2.9    | >= 3.0      |
-+------------+-----------+-------------+
-| netCDF4    | >= 1.4    | >= 1.5      |
-+------------+-----------+-------------+
-| gdal       | >= 3      | >= 3.2      |
-+------------+-----------+-------------+
-| xarray     | >= 0.17.0 | >= 0.17.0   |
-+------------+-----------+-------------+
-| h5netcdf   | >= 0.10.0 | >= 0.10.0   |
-+------------+-----------+-------------+
-| dask       | >= 2020.12| >= 2021.02  |
-+------------+-----------+-------------+
-
-
-You can check whether the required Dependencies are available on your computer by opening a Python console and enter:
-
->>> import <package_name>
-ImportError: No module named <package_name>
- 
-This will be the response in case the package is not available. 
-
-In case the import is successful, you should also check the version number:
-
->>> package_name.__version__
-some version number
-
-The version number should be consistent with the above `Dependencies`_.
-
+https://docs.wradlib.org/en/stable/installation.html#dependencies
 
 Optional Dependencies
 ---------------------
 
-Apart from the obligatory `Dependencies`_, some dependencies in wradlib are optional. This is because the installation of these dependencies can be somewhat tedious while many wradlib users will not need them anyway. In case users use a wradlib function that requires an optional dependency, and this dependency is not satisfied in the local environment, wradlib will raise an exception.
-
-As for now, the following dependencies are defined as optional:
-
-**The speedup module**
-
-The speedup module is intended as a collection of Fortran code in order to speed up specific wradlib function that are critical for performance.
-In order to build the speedup module as a shared library, you need to use f2py (https://sysbio.ioc.ee/projects/f2py2e/). f2py usually ships with numpy and should be available via the command line. To test whether f2py is available on your system, execute ``f2py`` on the system console. Or, alternatively, ``f2py.py``. If it is available, you should get a bunch of help instructions. Now change to the wradlib module directory and execute on the system console::
-
-    $ f2py.py -c -m speedup speedup.f
-
-Now the speedup module should be available.
-
-**xmltodict**
-
-We use xmltodict to convert the Rainbow Data Files (which have an metadata XML header) to an ordered dict. It is easily installed via `pip` or `conda`::
-
-    $ pip install xmltodict
-
-    $ conda install xmltodict
+https://docs.wradlib.org/en/stable/installation.html#optional-dependencies
