@@ -16,7 +16,7 @@ Since commit [dce9693](https://github.com/wradlib/wradlib/commit/dce9693c7a3df86
 
     1. Publish release if everything is fine
 
-    If these steps are carried out in this order, a new release/tag will be created. On CI the release is installed and tested once more. A source tarball and universal wheel of the release is deployed with [PyPI - the Python Package Index](https://pypi.python.org/pypi/wradlib) as well.
+    If these steps are carried out in this order, a new release/tag will be created. On CI the release is installed and tested once more. A source tarball and universal wheel of the release is deployed with [PyPI - the Python Package Index](https://pypi.org/project/wradlib/) as well.
 
 1. In [wradlib/wradlib-notebooks](https://github.com/wradlib/wradlib-notebooks):
 
